@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trap Guard — Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}h1,h2{line-height:1.25}</style>
+</head>
+<body>
+<h1>Trap Guard — Privacy Policy</h1>
+<p>Last updated: 14 December 2026</p>
+<p>Trap Guard is a Discord bot that creates a "trap" channel in a server and automatically punishes accounts that post in it, to stop spam and scam bots.</p>
+
+<h2>What the bot processes</h2>
+<ul>
+<li><strong>Messages in the trap channel only.</strong> When someone posts in the trap channel, the bot reads that message's author ID, username and the server ID in order to apply the punishment configured by the server (ban, kick with message deletion, or timeout) and to delete the message.</li>
+<li><strong>Server settings.</strong> The chosen punishment, the optional log channel ID and the admin-exemption option are stored inside the topic text of the trap channel itself, in your own server.</li>
+<li><strong>Slash command interactions.</strong> Commands such as /setup, /status and /aksi are processed to carry out your request.</li>
+</ul>
+
+<h2>What the bot does not do</h2>
+<ul>
+<li>It does not read, store or analyse messages outside the trap channel.</li>
+<li>It does not use the Message Content or Server Members privileged intents.</li>
+<li>It has no database and does not sell, share or transfer data to third parties.</li>
+</ul>
+
+<h2>Logs and retention</h2>
+<p>The hosting provider keeps the bot's console output, which may include a server name and a punished user's tag when an action fails. Such logs are kept for a few days by the host and are not used for any other purpose. If a server owner configures a log channel, punishment records are posted to that channel in the owner's own server.</p>
+
+<h2>Removing your data</h2>
+<p>Server administrators can run /nonaktifkan, delete the trap channel, or remove the bot from the server at any time; the bot then keeps nothing about that server.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: open an issue at <a href="https://github.com/FruHafizd/trap-guard/issues">github.com/FruHafizd/trap-guard/issues</a>.</p>
+</body>
+</html>
